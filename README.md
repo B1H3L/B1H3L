@@ -10,7 +10,9 @@
 
 ## Sobre mí
 
-**Desarrollador web** con proyectos en Java, Python, JavaScript y C: aplicaciones con Spring Boot, API REST y sistemas de diseño para interfaces.
+Soy desarrollador de software con **2 años de experiencia**, de Lima, Perú 🇵🇪.
+
+He participado en varios proyectos web, sobre todo sistemas de gestión académica, financiera y administrativa, y de ahí viene mi base en **PHP (Zend/Laminas), PostgreSQL y reportería PDF**. Fuera del trabajo me gusta construir mis propios proyectos, desde sistemas de diseño y APIs hasta cosas de bajo nivel en C, y seguir aprendiendo en el camino.
 
 ## Tecnologías
 
